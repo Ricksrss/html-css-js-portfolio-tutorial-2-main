@@ -1,387 +1,120 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meu Portfolio</title>
+    <title>Henrique Soares | Desenvolvedor Full-Stack</title>
+    <meta name="description" content="Portfólio profissional de Helier Henrique Santos Campocano Soares, desenvolvedor Web Full-Stack." />
+    <meta name="author" content="Helier Henrique Santos Campocano Soares" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="mediaqueries.css" />
+    <script defer src="script.js"></script>
   </head>
-  <body>
-    <nav id="desktop-nav">
-      <div class="logo">Henrique Soares</div>
-      <button id="theme-toggle-btn" class="btn btn-color-2" aria-label="Toggle theme">🌙</button>
+  <body class="dark">
+    <div id="toast" class="toast" aria-live="polite">Bem-vindo(a) ao portfólio! 🚀</div>
 
-      <div>
-        <ul class="nav-links">
-          <li><a href="#about">Sobre</a></li>
-          <li><a href="#experience">Habilidades</a></li>
-          <li><a href="#projects">Projetos</a></li>
-          <li><a href="#contact">Contato</a></li>
-        </ul>
-      </div>
-    </nav>
-    <nav id="hamburger-nav">
-      <div class="logo">Henrique Soares</div>
-      <div class="hamburger-menu">
-        <div class="hamburger-icon" onclick="toggleMenu()">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-        <div class="menu-links">
-          <li><a href="#about" onclick="toggleMenu()">Sobre</a></li>
-          <li><a href="#experience" onclick="toggleMenu()">Experiencias</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projetos</a></li>
-          <li><a href="#contact" onclick="toggleMenu()">Contato</a></li>
-        </div>
-      </div>
-    </nav>
-    <section id="profile">
-      <div class="section__pic-container">
-        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
-      </div>
-      <div class="section__text">
-        <p class="section__text__p1">Olá, eu sou</p>
-        <h1 class="title">Henrique Soares</h1>
-        <p class="section__text__p2">Desenvolvedor Full-Stack</p>
-        <div class="btn-container">
-          <button class="btn btn-color-1" onclick="location.href='./#contact'">
-            Contato
-          </button>
-        </div>
-        <div id="socials-container">
-          <a href="https://linkedin.com/in/henrique-soares-719819232/" target="_blank" rel="noopener noreferrer">
-            <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon" />
-          </a>
-          <a href="https://github.com/Ricksrss" target="_blank" rel="noopener noreferrer">
-            <img src="./assets/github.png" alt="My Github profile" class="icon" />
-          </a>
-        </div>
-      </div>
-    </section>
-    <section id="about">
-      <p class="section__text__p1">Saiba Mais</p>
-      <h1 class="title">Sobre mim</h1>
-      <div class="section-container">
-        <div class="section__pic-container">
-          <img
-            src="./assets/about-pic.png"
-            alt="Profile picture"
-            class="about-pic"
-          />
-        </div>
-        <div class="about-details-container">
-          <div class="about-containers">
-            <div class="details-container">
-              <img
-                src="./assets/experience.png"
-                alt="Experience icon"
-                class="icon"
-              />
-              <h3>Experiencia </h3>
-              <p>1+ Ano <br />Desenvolvimento Front-End</p>
-            </div>
-            <div class="details-container">
-              <img
-                src="./assets/education.png"
-                alt="Education icon"
-                class="icon"
-              />
-              <h3>Education</h3>
-              <p>Tecnólogo<br />Analise e Desenvolvimento de Sistemas</p>
-            </div>
-          </div>
-          <div class="text-container">
-            <p>
-              Olá! Sou Helier Henrique Santos Campocano Soares, estudante de Análise e Desenvolvimento de Sistemas e apaixonado por criar soluções que unam tecnologia e criatividade.
-              Tenho experiência com desenvolvimento web usando , HTML e CSS e JavaScript além de conhecimento em Git/GitHub, metodologias ágeis e ferramentas como Trello e Notion.
-
-              Meu foco é crescer na área de suporte técnico e desenvolvimento web júnior, aplicando minhas habilidades para resolver problemas e entregar resultados de qualidade.
-              Já atuei como moderador por 2 anos no jogo BombCrypto, experiência que fortaleceu minha comunicação, organização e gestão de comunidades.
-
-              Falo português nativo e inglês avançado, e no meu tempo livre adoro explorar novas tecnologias e jogar .
-              Seja codando, estudando ou jogando, estou sempre buscando aprender e evoluir. 🚀
-            </p>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#experience'"
-      />
-    </section>
-    <section id="experience">
-      <p class="section__text__p1">Explore Minhas</p>
-      <h1 class="title">Experiências</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container">
-            <h2 class="experience-sub-title">Desenvolvimento Front-End</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>HTML</h3>
-                  <p>Experiente</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>CSS</h3>
-                  <p>Experiente</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SASS</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>JavaScript</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>TypeScript</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Material UI</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-            </div>
-          </div>
-          <div class="details-container">
-            <h2 class="experience-sub-title">Desenvolvimento Front-End</h2>
-            <div class="article-container">
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>SQL</h3>
-                  <p>Basico</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Node JS</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Express JS</h3>
-                  <p>Iniciante</p>
-                </div>
-              </article>
-              <article>
-                <img
-                  src="./assets/checkmark.png"
-                  alt="Experience icon"
-                  class="icon"
-                />
-                <div>
-                  <h3>Git</h3>
-                  <p>Intermediario</p>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Meus Projetos</p>
-      <h1 class="title">Projetos</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-1.png"
-                alt="Project 1"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Projeto 1</h2>
-            <div class="btn-container">
-              <a
-                href="https://github.com/Ricksrss/Desafio-React"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Github</a
-              >
-              <a
-                href="https://desafio-reactt.netlify.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Live Demo</a
-              >
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-2.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Projeto 2</h2>
-            <div class="btn-container">
-              <a
-                href="https://github.com/Ricksrss/DesafioCCXP"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Github</a
-              >
-              <a
-                href="https://ricksrss.github.io/DesafioCCXP/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Live Demo</a
-              >
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/project-3.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Project 3</h2>
-            <div class="btn-container">
-              <a
-                href="https://github.com/Ricksrss/projeto-lading-page"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Github</a
-              >
-              <a
-                href="https://sitedncteste.netlify.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-color-2 project-btn"
-                >Live Demo</a
-              >
-            </div>
-          </div>
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
-    </section>
-    <section id="contact">
-      <p class="section__text__p1">Entre em Contato</p>
-      <h1 class="title">Contato</h1>
-      <div class="contact-info-upper-container">
-        <div class="contact-info-container">
-          <img
-            src="./assets/email.png"
-            alt="Email icon"
-            class="icon contact-icon email-icon"
-          />
-          <p><a href="mailto:examplemail@gmail.com">henrique.hsoares@gmail.com</a></p>
-        </div>
-        <div class="contact-info-container">
-          <img
-            src="./assets/linkedin.png"
-            alt="LinkedIn icon"
-            class="icon contact-icon"
-          />
-          <p>
-            <a
-              href="https://www.linkedin.com/in/henrique-soares-719819232/"
-              target="_blank"
-              rel="noopener noreferrer"
-              >LinkedIn</a
-            >
-          </p>
-        </div>
-      </div>
-    </section>
-    <footer>
-      <nav>
-        <div class="nav-links-container">
-          <ul class="nav-links">
-            <li><a href="#about">Sobre</a></li>
-            <li><a href="#experience">Experiências</a></li>
-            <li><a href="#projects">Projetos</a></li>
-            <li><a href="#contact">Contato</a></li>
+    <header class="header">
+      <div class="container">
+        <h1 class="logo">Henrique Soares</h1>
+        <nav class="nav">
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
           </ul>
+          <button id="theme-toggle">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <section id="hero" class="hero">
+      <div class="container">
+        <div class="hero-text">
+          <h2>Olá, eu sou</h2>
+          <h1><span id="typed-text"></span><span class="cursor">|</span></h1>
+          <p>Desenvolvedor Web Full-Stack focado em criar experiências digitais modernas e funcionais.</p>
+          <div class="hero-buttons">
+            <a href="#contato" class="btn">Fale comigo</a>
+            <a href="https://github.com/Ricksrss" target="_blank" class="btn secondary">GitHub</a>
+          </div>
         </div>
-      </nav>
-      <p>Copyright &#169; 2025 Henrique Soares. All Rights Reserved.</p>
+        <div class="hero-img">
+          <img src="assets/profile-pic.png" alt="Foto de Henrique Soares" />
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre reveal">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <p>Sou Helier Henrique Santos Campocano Soares, desenvolvedor web com experiência em front-end e back-end. Estudo Análise e Desenvolvimento de Sistemas e sou apaixonado por criar soluções criativas, funcionais e com impacto real. Com conhecimento em HTML, CSS, JavaScript, Node.js, Git e metodologias ágeis, busco sempre evoluir na área tech.</p>
+      </div>
+    </section>
+
+    <section id="habilidades" class="habilidades reveal">
+      <div class="container">
+        <h2>Habilidades</h2>
+        <div class="skills-grid">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">TypeScript</div>
+          <div class="skill">Node.js</div>
+          <div class="skill">Express</div>
+          <div class="skill">Git & GitHub</div>
+          <div class="skill">SQL</div>
+          <div class="skill">Material UI</div>
+          <div class="skill">Figma</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="projetos reveal">
+      <div class="container">
+        <h2>Projetos em Destaque</h2>
+        <div class="projetos-grid">
+          <div class="projeto">
+            <img src="assets/project-1.png" alt="Projeto 1" />
+            <h3>Desafio React</h3>
+            <a href="https://github.com/Ricksrss/Desafio-React" target="_blank">Código</a>
+            <a href="https://desafio-reactt.netlify.app/" target="_blank">Demo</a>
+          </div>
+          <div class="projeto">
+            <img src="assets/project-2.png" alt="Projeto 2" />
+            <h3>Desafio CCXP</h3>
+            <a href="https://github.com/Ricksrss/DesafioCCXP" target="_blank">Código</a>
+            <a href="https://ricksrss.github.io/DesafioCCXP/" target="_blank">Demo</a>
+          </div>
+          <div class="projeto">
+            <img src="assets/project-3.png" alt="Projeto 3" />
+            <h3>Lading Page DNCTeste</h3>
+            <a href="https://github.com/Ricksrss/projeto-lading-page" target="_blank">Código</a>
+            <a href="https://sitedncteste.netlify.app/" target="_blank">Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato reveal">
+      <div class="container">
+        <h2>Entre em contato</h2>
+        <p>Quer conversar sobre oportunidades ou trocar uma ideia? Me mande um e-mail ou me adicione no LinkedIn!</p>
+        <div class="contato-links">
+          <a href="mailto:henrique.hsoares@gmail.com">📧 henrique.hsoares@gmail.com</a>
+          <a href="https://www.linkedin.com/in/henrique-soares-719819232/" target="_blank">💼 LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 Henrique Soares. Todos os direitos reservados.</p>
+      </div>
     </footer>
-    <script src="script.js"></script>
+
+    <button id="backToTop" aria-label="Voltar ao topo">⬆</button>
   </body>
 </html>
